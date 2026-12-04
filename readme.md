@@ -14,9 +14,9 @@ Subscribe to the [RSS Feed](https://kjaymiller.com/allposts.rss)
 
 ## Latest Conduit Episode
 
-### [141: The Age of Time with Pete Wright](http://relay.fm/conduit/141)
+### [142: Fresh Starts and New Beginnings](http://relay.fm/conduit/142)
 
-Jay is galavanting around again so Kathy brought a close friend and professional podcaster Pete Wright to hang out and talk about The Age of Time and how it can affect your productivity margin.
+Jay has a new job, a new laptop, and a new outlook on a lot of things. Kathy has a new headache and it’s all Jays fault.
 
 <img src="https://kjaymiller.s3-us-west-2.amazonaws.com/images/conduit_artwork.png" height="200" width="200" alt="Conduit Podcast Logo"/>
 
