@@ -4,7 +4,7 @@
 
 <p>I mean I knew this already but a reminder is always nice. I ask those defending them, would you let your daughter work at NVIDIA knowing who is at the top.</p>
 
-More updates at [kjaymiller.com](https://kjaymiller.com/microblog/microblog)
+More updates at [kjaymiller.com](https://kjaymiller.com/microblog)
 
 ### Latest Blog Post - [I guess the phrase is Pragmatic Restitutionist](https://kjaymiller.com/blog/i-guess-the-phrase-is-pragmatic-restitutionist.html)
 
