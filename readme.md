@@ -12,9 +12,9 @@ Subscribe to the [RSS Feed](https://kjaymiller.com/allposts.rss)
 
 ## Latest Conduit Episode
 
-### [142: Fresh Starts and New Beginnings](http://relay.fm/conduit/142)
+### [143: Systems Check Winter 2026](http://relay.fm/conduit/143)
 
-Jay has a new job, a new laptop, and a new outlook on a lot of things. Kathy has a new headache and it’s all Jays fault.
+It's been a season of changes this year, but Kathy and Jay go through what's changed and what is the same in their systems.
 
 <img src="https://kjaymiller.s3-us-west-2.amazonaws.com/images/conduit_artwork.png" height="200" width="200" alt="Conduit Podcast Logo"/>
 
