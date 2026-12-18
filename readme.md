@@ -1,6 +1,8 @@
 ## Status
 
-<p>The first video for fly that I've made is now out and of course its about the post-quantum stuff</p>
+<p>I genuinely love interviewing teammates. These folks are absolutely amazing and I'm consistently impressed with what they're able to accomplish.</p>
+
+<p>This latest video is about them making Sprites2</p>
 
 More updates at [kjaymiller.com](https://kjaymiller.com/microblog/microblog)
 
