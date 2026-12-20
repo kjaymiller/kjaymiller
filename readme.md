@@ -1,12 +1,10 @@
 ## Status
 
-<p>I genuinely love interviewing teammates. These folks are absolutely amazing and I'm consistently impressed with what they're able to accomplish.</p>
-
-<p>This latest video is about them making Sprites2</p>
+<p>Tennessee vs Iowa was a great 2nd Half</p>
 
 More updates at [kjaymiller.com](https://kjaymiller.com/microblog/microblog)
 
-### Latest Blog Post - [The Headless Keyring Saga](https://kjaymiller.com/blog/homelab-build-debugging-fnox-and-keyring)
+### Latest Blog Post - [So I have Type 2 Diabetes](https://kjaymiller.com/blog/so-i-have-type-2-diabetes/)
 
 More Posts: <https://kjaymiller.com/blog/blog1.html>.
 
