@@ -1,6 +1,6 @@
 ## Status
 
-<p>Tennessee vs Iowa was a great 2nd Half</p>
+<p>Jeff Triplett conviced me that herdr is great and I'm probably doing it wrong but I added a fly control panel into herdr so I can do basic sprite management and quick access to my sprites urls.</p>
 
 More updates at [kjaymiller.com](https://kjaymiller.com/microblog/microblog)
 
