@@ -1,10 +1,10 @@
 ## Status
 
-<p>Jeff Triplett conviced me that herdr is great and I'm probably doing it wrong but I added a fly control panel into herdr so I can do basic sprite management and quick access to my sprites urls.</p>
+<p>Sharing this with my community because I want y'all to participate and maybe win some $$ or gifts!</p>
 
 More updates at [kjaymiller.com](https://kjaymiller.com/microblog/microblog)
 
-### Latest Blog Post - [So I have Type 2 Diabetes](https://kjaymiller.com/blog/so-i-have-type-2-diabetes/)
+### Latest Blog Post - [People in 2026 that made my Year 👀](https://kjaymiller.com/blog/people-in-2026-that-made-my-year/)
 
 More Posts: <https://kjaymiller.com/blog/blog1.html>.
 
